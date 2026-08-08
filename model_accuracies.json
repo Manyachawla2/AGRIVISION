@@ -1,0 +1,8 @@
+{
+    "Logistic Regression": 0.9385,
+    "Decision Tree": 0.893,
+    "Random Forest": 0.9325,
+    "Support Vector Machine": 0.9365,
+    "KNN": 0.886,
+    "Gradient Boosting": 0.9345
+}

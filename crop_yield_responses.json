@@ -1,0 +1,468 @@
+{
+    "greetings": {
+        "patterns": [
+            "hi",
+            "hello",
+            "hey",
+            "good morning",
+            "good evening",
+            "good afternoon",
+            "yo",
+            "hola"
+        ],
+        "responses": [
+            "Hi! I'm AgriVision AI, your Crop Yield Prediction Assistant. Ask me about crops, weather, soil, or yield factors!",
+            "Hello! Ready to talk about crop yield prediction and smart agriculture?",
+            "Hey there! I can help you understand what affects crop yield and how machine learning can support agriculture.",
+            "Welcome to AgriVision AI! Ask me anything about crop yield, farming, or agricultural data."
+        ]
+    },
+
+    "about_chatbot": {
+        "patterns": [
+            "who are you",
+            "what are you",
+            "tell me about yourself",
+            "about yourself",
+            "introduce yourself",
+            "what is agrivision ai",
+            "what is agrivision",
+            "tell me about agrivision"
+        ],
+        "responses": [
+            "I am AgriVision AI, an agriculture-focused AI chatbot designed to help users understand crop yield prediction, farming conditions, and agricultural data.",
+            "I am the AgriVision AI Assistant. I can answer questions about soil, weather, irrigation, fertilizers, pests, crops, and machine learning-based crop yield prediction.",
+            "I am an AI-powered agriculture assistant developed as part of the AgriVision AI project. My goal is to make agricultural information easier to understand and support data-driven farming decisions."
+        ]
+    },
+
+
+
+    "help": {
+        "patterns": [
+            "help",
+            "what can you do",
+            "assist",
+            "how can you help me",
+            "what questions can i ask"
+        ],
+        "responses": [
+            "I can answer questions about crop yield prediction, soil, weather, rainfall, temperature, fertilizers, irrigation, pests, crop types, machine learning, datasets, and AgriVision AI.",
+            "You can ask me questions like 'What affects crop yield?', 'How does rainfall affect crops?', 'What is Random Forest?', or 'How does AgriVision AI work?'",
+            "I can also help you understand the inputs used for crop yield prediction and explain how machine learning is used in agriculture."
+        ]
+    },
+
+    "what_is_crop_yield": {
+        "patterns": [
+            "what is crop yield",
+            "define crop yield",
+            "meaning of crop yield",
+            "explain crop yield",
+            "crop yield"
+        ],
+        "responses": [
+            "Crop yield is the amount of a crop produced per unit area of land, usually measured in tonnes per hectare.",
+            "Crop yield refers to the amount of agricultural production obtained from a specific area of farmland."
+        ]
+    },
+
+    "yield_prediction": {
+        "patterns": [
+            "what is crop yield prediction",
+            "crop yield prediction",
+            "predict yield",
+            "explain yield prediction",
+            "how does yield prediction work"
+        ],
+        "responses": [
+            "Crop yield prediction uses historical agricultural data, weather conditions, soil information, and farming practices to estimate expected crop production.",
+            "It is the process of forecasting the expected output of a crop using statistical techniques or machine learning models.",
+            "Machine learning models can learn patterns from previous agricultural data and use them to predict future crop yield."
+        ]
+    },
+
+    "factors_affecting_yield": {
+        "patterns": [
+            "factors affect yield",
+            "factors affect crop yield",
+            "what affects crop yield",
+            "yield factors",
+            "what influences yield",
+            "influence crop yield",
+            "affect crop yield"
+        ],
+        "responses": [
+            "Important factors include soil type, soil pH, rainfall, temperature, humidity, fertilizer usage, irrigation, pesticide usage, planting density, crop type, and previous crop.",
+            "Crop yield is influenced by weather conditions, soil properties, water availability, nutrients, pest management, seed quality, and farming practices.",
+            "AgriVision AI analyzes several agricultural features together because crop yield is usually affected by multiple factors."
+        ]
+    },
+
+
+
+    "input_features": {
+        "patterns": [
+            "what inputs are required",
+            "what data do you need",
+            "which features are used",
+            "what parameters are used",
+            "what values are required for prediction",
+            "inputs for prediction",
+            "features for prediction"
+        ],
+        "responses": [
+            "The prediction system can use crop, region, soil type, soil pH, rainfall, temperature, humidity, fertilizer usage, irrigation, pesticide usage, planting density, and previous crop.",
+            "The main prediction inputs are agricultural, environmental, and farming-related features that can influence crop yield.",
+            "To make a prediction, the system requires the agricultural values requested by the prediction model."
+        ]
+    },
+
+    "prediction": {
+        "patterns": [
+            "start prediction",
+            "make a prediction",
+            "predict my crop yield",
+            "predict my yield",
+            "can you predict my yield",
+            "classify my crop",
+            "i want a prediction"
+        ],
+        "responses": [
+            "Sure! I can help with a crop yield prediction. Please provide the required agricultural values such as crop, region, soil type, soil pH, rainfall, temperature, humidity, fertilizer usage, irrigation, pesticide usage, planting density, and previous crop.",
+            "Prediction mode selected. Please provide the agricultural input values required by the model.",
+            "I can estimate the expected crop yield using the trained machine learning model once the required agricultural information is provided."
+        ]
+    },
+
+    "classification": {
+        "patterns": [
+            "classification",
+            "crop yield classification",
+            "yield classification",
+            "low medium high",
+            "classify yield",
+            "what are the yield categories",
+            "yield categories"
+        ],
+        "responses": [
+            "Crop yield classification divides production into categories such as Low, Medium, and High.",
+            "The classification model uses agricultural parameters to predict whether the expected crop yield falls into the Low, Medium, or High category.",
+            "Yield classification helps users understand the expected level of crop production more easily."
+        ]
+    },
+
+    "soil": {
+        "patterns": [
+            "soil",
+            "soil type",
+            "soil quality",
+            "soil fertility",
+            "how does soil affect yield"
+        ],
+        "responses": [
+            "Soil quality plays an important role in crop yield. Soil type, nutrient content, drainage, and pH can all affect plant growth.",
+            "Different crops perform better in different soil conditions. Fertile, well-drained soil generally supports healthier crop growth.",
+            "Soil testing helps farmers understand nutrient levels and pH so that appropriate crops and fertilizers can be selected."
+        ]
+    },
+
+    "soil_ph": {
+        "patterns": [
+            "what is soil ph",
+            "how does ph affect crops",
+            "soil ph importance",
+            "best soil ph",
+            "ph of soil"
+        ],
+        "responses": [
+            "Soil pH affects how easily plants can absorb nutrients. Extremely acidic or alkaline soil can reduce nutrient availability.",
+            "The ideal soil pH depends on the crop being grown. Soil testing helps determine whether the soil needs improvement.",
+            "Maintaining suitable soil pH improves nutrient availability and can support healthier crop growth."
+        ]
+    },
+
+    "weather": {
+        "patterns": [
+            "weather",
+            "climate",
+            "weather effect",
+            "climate effect",
+            "how does weather affect yield"
+        ],
+        "responses": [
+            "Weather is one of the most important factors affecting crop yield. Temperature, rainfall, and humidity can strongly influence plant growth.",
+            "Extreme weather conditions such as drought, floods, excessive heat, or cold can negatively affect crop production.",
+            "Climate conditions influence crop growth throughout the entire growing season."
+        ]
+    },
+
+    "rainfall": {
+        "patterns": [
+            "rainfall",
+            "how does rainfall affect crops",
+            "impact of rainfall on yield",
+            "too much rain",
+            "too little rain",
+            "rainfall impact",
+            "does rain increase yield"
+        ],
+        "responses": [
+            "Adequate rainfall supports crop growth, but excessive rainfall can cause flooding, soil erosion, nutrient loss, and crop diseases.",
+            "Insufficient rainfall can cause water stress and reduce crop growth, while excessive rainfall may damage roots and increase disease risk.",
+            "The ideal amount of rainfall depends on the crop, soil type, climate, and growth stage."
+        ]
+    },
+
+    "temperature": {
+        "patterns": [
+            "temperature",
+            "how does temperature affect crops",
+            "temperature effect on yield",
+            "high temperature",
+            "low temperature",
+            "heat stress",
+            "cold stress"
+        ],
+        "responses": [
+            "Temperature affects seed germination, plant growth, flowering, and crop maturity. Extremely high or low temperatures can reduce yield.",
+            "Each crop has an optimal temperature range. Temperatures outside that range can cause stress and negatively affect crop production.",
+            "Heat stress can reduce plant growth and productivity, while extremely cold conditions can damage sensitive crops."
+        ]
+    },
+
+    "humidity": {
+        "patterns": [
+            "humidity",
+            "how does humidity affect crops",
+            "humidity effect on yield",
+            "high humidity",
+            "low humidity"
+        ],
+        "responses": [
+            "Humidity affects plant water loss and disease development. High humidity can increase the risk of fungal diseases, while very low humidity can increase water stress.",
+            "The effect of humidity depends on the crop, temperature, and other environmental conditions."
+        ]
+    },
+
+    "fertilizer": {
+        "patterns": [
+            "fertilizer",
+            "fertiliser",
+            "nutrients",
+            "npk",
+            "how does fertilizer affect yield"
+        ],
+        "responses": [
+            "Fertilizers provide nutrients such as nitrogen, phosphorus, and potassium that support plant growth.",
+            "Balanced fertilizer application based on soil testing can improve crop productivity.",
+            "Overusing fertilizers can harm soil health and may reduce crop performance."
+        ]
+    },
+
+    "fertilizer_overuse": {
+        "patterns": [
+            "fertilizer overuse",
+            "too much fertilizer",
+            "excess fertilizer",
+            "fertilizer damage crops",
+            "can too much fertilizer reduce yield"
+        ],
+        "responses": [
+            "Yes, excessive fertilizer use can damage plants, create nutrient imbalances, reduce soil health, and potentially reduce crop yield.",
+            "More fertilizer does not always mean higher yield. Balanced nutrient management is important for healthy crop growth."
+        ]
+    },
+
+    "irrigation": {
+        "patterns": [
+            "irrigation",
+            "water supply",
+            "watering crops",
+            "how does irrigation affect yield"
+        ],
+        "responses": [
+            "Proper irrigation ensures crops receive enough water during important growth stages.",
+            "Insufficient water can cause stress, while excessive irrigation can cause waterlogging and root problems.",
+            "Efficient irrigation systems can help improve water use and support better crop growth."
+        ]
+    },
+
+    "pests": {
+        "patterns": [
+            "pest",
+            "disease",
+            "insects",
+            "crop disease",
+            "pests affect yield"
+        ],
+        "responses": [
+            "Pests and diseases can significantly reduce crop yield if they are not managed properly.",
+            "Integrated Pest Management combines biological, cultural, and chemical methods to manage pests while reducing crop damage.",
+            "Crop rotation, resistant varieties, monitoring, and timely pest management can help reduce yield losses."
+        ]
+    },
+
+    "crop_rotation": {
+        "patterns": [
+            "what is crop rotation",
+            "benefits of crop rotation",
+            "why rotate crops",
+            "crop rotation improve yield"
+        ],
+        "responses": [
+            "Crop rotation means growing different crops on the same land in different seasons. It can improve soil health and reduce pest buildup.",
+            "Crop rotation can help manage soil nutrients and reduce the spread of certain pests and diseases."
+        ]
+    },
+
+    "crops_wheat": {
+        "patterns": [
+            "wheat"
+        ],
+        "responses": [
+            "Wheat yield depends on temperature, timely sowing, soil conditions, and adequate irrigation.",
+            "Wheat generally grows well in cool climates with suitable rainfall and well-drained soil."
+        ]
+    },
+
+    "crops_rice": {
+        "patterns": [
+            "rice",
+            "paddy"
+        ],
+        "responses": [
+            "Rice requires suitable water availability and warm temperatures. Its yield is strongly influenced by irrigation, rainfall, soil, and variety.",
+            "Rice production is affected by water availability, temperature, soil conditions, and the variety planted."
+        ]
+    },
+
+    "crops_maize": {
+        "patterns": [
+            "maize",
+            "corn"
+        ],
+        "responses": [
+            "Maize yield is sensitive to temperature stress, especially during flowering. It generally performs well in fertile, well-drained soil with sufficient moisture.",
+            "Maize requires suitable temperature, water availability, nutrients, and appropriate planting density for good production."
+        ]
+    },
+
+    "crops_cotton": {
+        "patterns": [
+            "cotton"
+        ],
+        "responses": [
+            "Cotton requires a long frost-free period, sufficient sunshine, and suitable water availability.",
+            "Cotton yield can be affected by pests, soil fertility, irrigation, temperature, and rainfall."
+        ]
+    },
+
+    "crops_sugarcane": {
+        "patterns": [
+            "sugarcane"
+        ],
+        "responses": [
+            "Sugarcane requires a long growing season, warm conditions, suitable soil nutrients, and sufficient water.",
+            "Sugarcane yield is influenced by irrigation, soil nutrients, climate, and harvest timing."
+        ]
+    },
+
+
+
+    "accuracy": {
+        "patterns": [
+            "how accurate are you",
+            "what is your accuracy",
+            "model accuracy",
+            "is the prediction accurate",
+            "can i trust the prediction",
+            "how reliable is the prediction"
+        ],
+        "responses": [
+            "Prediction accuracy depends on the quality of the dataset, the features used, the machine learning model, and the amount of training data.",
+            "No machine learning model can guarantee a perfect result. Real-world weather, soil, and farming conditions can affect the actual yield.",
+            "The model should be evaluated using suitable metrics such as accuracy, precision, recall, F1-score, R2 score, MAE, or RMSE depending on the prediction task."
+        ]
+    },
+
+
+    "importance": {
+        "patterns": [
+            "why is yield prediction important",
+            "importance of prediction",
+            "why predict yield",
+            "benefits of crop yield prediction"
+        ],
+        "responses": [
+            "Accurate yield prediction helps farmers plan resources, governments manage food supply, and markets prepare for expected production.",
+            "It supports better decisions about irrigation, fertilizer use, storage planning, and reducing the risk of food shortages.",
+            "Yield prediction can help farmers make more informed and data-driven decisions."
+        ]
+    },
+
+
+
+    "thanks": {
+        "patterns": [
+            "thank",
+            "thanks",
+            "thank you",
+            "appreciate it"
+        ],
+        "responses": [
+            "You're welcome! Happy farming!",
+            "No problem! Ask me if you have more questions.",
+            "Glad I could help with your crop yield query!"
+        ]
+    },
+
+    "compliment": {
+        "patterns": [
+            "you are smart",
+            "good bot",
+            "nice bot",
+            "you are helpful",
+            "great chatbot"
+        ],
+        "responses": [
+            "Thank you! I try my best to help with crop yield and agriculture-related questions.",
+            "That's kind of you! Let me know what else you'd like to explore about farming and crop yields."
+        ]
+    },
+
+    "goodbye": {
+        "patterns": [
+            "bye",
+            "goodbye",
+            "see you",
+            "see ya",
+            "exit",
+            "quit"
+        ],
+        "responses": [
+            "Bye! Wishing you a bountiful harvest!",
+            "Goodbye! Come back anytime you have crop questions.",
+            "Take care! Good luck with your farming and predictions."
+        ]
+    },
+
+    "fallback": {
+        "patterns": [],
+        "responses": [
+            "I'm not sure about that one. Try asking about weather, soil, fertilizer, irrigation, pests, crops, machine learning, or crop yield prediction.",
+            "Hmm, I don't have an answer for that yet. Could you ask about an agriculture or crop yield-related topic?",
+            "Sorry, I didn't understand. You could ask things like 'What factors affect crop yield?' or 'How does rainfall impact yield?'",
+            "I am currently focused on agriculture, crop yield prediction, farming conditions, and machine learning. Try asking me something related to these topics."
+        ]
+    },
+
+    "encouragements": [
+        "Feel free to ask me more about crop yield prediction!",
+        "What else would you like to know about farming or crops?",
+        "Curious about a specific crop? Just ask!",
+        "I'm here — ask me about soil, weather, fertilizers, or prediction models!",
+        "Got another question about agriculture? Go ahead!",
+        "Let's keep exploring — what's next on your mind?"
+    ]
+}
