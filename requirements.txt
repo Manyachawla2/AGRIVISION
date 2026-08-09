@@ -2,7 +2,6 @@ streamlit
 pandas
 numpy
 scikit-learn
-tensorflow
+matplotlib
 plotly
-requests
 joblib
