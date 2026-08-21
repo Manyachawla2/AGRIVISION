@@ -16,6 +16,33 @@ import streamlit as st
 
 BASE_DIR = Path(__file__).resolve().parent
 
+# OpenWeather API key for the Weather page
+OPENWEATHER_API_KEY = os.getenv(
+    "OPENWEATHER_API_KEY",
+    "ca0d2210fad811619040b5195203d882",
+)
+
+
+def get_current_weather(city: str):
+    """Fetch current weather for a city from OpenWeather."""
+    response = requests.get(
+        "https://api.openweathermap.org/data/2.5/weather",
+        params={
+            "q": city,
+            "appid": OPENWEATHER_API_KEY,
+            "units": "metric",
+        },
+        timeout=10,
+    )
+    if response.status_code == 401:
+        raise RuntimeError(
+            "Weather API key is not active yet. New OpenWeather keys can take some time to activate."
+        )
+    if response.status_code == 404:
+        raise RuntimeError("City not found. Please enter a valid city name.")
+    response.raise_for_status()
+    return response.json()
+
 
 
 
@@ -382,6 +409,7 @@ with st.sidebar:
             "🔮 Yield Classification",
             "📊 Model Comparison",
             "📈 Data Analytics",
+            "🌦️ Weather",
             "🤖 Chatbot",
         ],
         label_visibility="collapsed",
@@ -687,6 +715,55 @@ elif page == "📈 Data Analytics":
                       title="Correlation Matrix", color_continuous_scale="Greens"),
             use_container_width=True,
         )
+
+
+# ---------------------------------------------------------------------------
+# WEATHER
+# ---------------------------------------------------------------------------
+elif page == "🌦️ Weather":
+    st.title("🌦️ Live Weather")
+    st.caption("Check current weather conditions for any city using OpenWeather.")
+
+    city = st.text_input("🏙️ Enter city name", value="Delhi")
+
+    if st.button("🔍 Get Weather", use_container_width=True):
+        if not city.strip():
+            st.warning("Please enter a city name.")
+        else:
+            try:
+                weather_data = get_current_weather(city.strip())
+
+                location_name = weather_data.get("name", city.title())
+                country = weather_data.get("sys", {}).get("country", "")
+                weather_main = weather_data.get("weather", [{}])[0]
+                description = weather_main.get("description", "N/A").title()
+                icon_code = weather_main.get("icon")
+                main = weather_data.get("main", {})
+                wind = weather_data.get("wind", {})
+
+                st.subheader(f"📍 {location_name}{', ' + country if country else ''}")
+
+                if icon_code:
+                    st.image(
+                        f"https://openweathermap.org/img/wn/{icon_code}@2x.png",
+                        width=90,
+                    )
+                st.markdown(f"### {description}")
+
+                c1, c2, c3, c4 = st.columns(4)
+                c1.metric("🌡️ Temperature", f"{main.get('temp', 0):.1f} °C")
+                c2.metric("🤗 Feels Like", f"{main.get('feels_like', 0):.1f} °C")
+                c3.metric("💧 Humidity", f"{main.get('humidity', 0)}%")
+                c4.metric("💨 Wind Speed", f"{wind.get('speed', 0):.1f} m/s")
+
+                c5, c6 = st.columns(2)
+                c5.metric("🔽 Minimum Temp", f"{main.get('temp_min', 0):.1f} °C")
+                c6.metric("🔼 Maximum Temp", f"{main.get('temp_max', 0):.1f} °C")
+
+            except requests.RequestException as error:
+                st.error(f"Could not fetch weather data: {error}")
+            except Exception as error:
+                st.error(str(error))
 
 
 elif page == "🤖 Chatbot":
